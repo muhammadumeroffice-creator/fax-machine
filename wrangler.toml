@@ -10,7 +10,7 @@ rules = [
 binding = "FAX_DB"
 database_name = "fax-machine"
 # Replace this with your own database ID
-database_id = "4d0b1052-e962-41f0-81dd-5f98d87afc30"
+database_id = "8e956193-1457-4c38-bec9-1e9626fc60d3"
 
 [[r2_buckets]]
 binding = "FAX_FILES"
